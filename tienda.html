@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Tienda de informática</title>
+<meta name="claude:search" content="Web de un taller de reparación de ordenadores, móviles, tablets y consolas con tienda de informática y un programa de caja. Catálogo con secciones de ordenadores, impresoras, componentes, periféricos, accesorios y redes, con botón comprar y pedido para recoger en tienda.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Source+Sans+3:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header class="top"><div class="w">
+  <a class="brand" href="index.html" aria-label="Reparaciones Hontecillas, inicio"><img src="img/logo-icono.jpg" alt=""><span><b>Reparaciones</b><strong>Hontecillas</strong></span></a>
+  <nav aria-label="Principal"><a href="index.html">Inicio</a><a href="reparaciones.html">Reparaciones</a><a href="tienda.html" aria-current="page">Tienda</a><a href="software.html">Programa de caja</a><a href="contacto.html">Contacto</a><a id="navped" href="tienda.html#pedido">Pedido</a></nav>
+  <a class="btn p" href="contacto.html#movil">Pedir presupuesto</a>
+</div></header>
+<main>
+<div class="cab"><div class="w"><h1>Tienda de informática</h1><p>Elige una sección, añade lo que quieras con Comprar y prepara tu pedido para recogerlo en tienda.</p></div></div><section class="sec"><div class="w">
+  <div class="cats" id="cats" role="tablist" aria-label="Secciones de la tienda"></div>
+  <div class="chips" id="chips" role="group" aria-label="Tipo de producto"></div>
+  <div class="pg" id="pg"></div>
+  <p class="nota">Productos, fotos y precios de ejemplo; se sustituirán por el catálogo real. El pago y la recogida se acuerdan con la tienda.</p>
+  <div class="ord" id="ord"><h3>Tu pedido</h3><div id="ol"></div><div class="ot"><span>Total</span><span id="ot"></span></div><a class="btn p" href="contacto.html#pedido" id="ord-go">Preparar pedido</a></div>
+</div></section>
+<a class="btn p bolsa" id="bolsa" href="#ord">Ver pedido</a>
+</main>
+<footer><div class="w"><img src="img/logo-completo.jpg" alt="Reparaciones Hontecillas: ordenadores, móviles, tablets y consolas"><nav aria-label="Pie"><a href="index.html">Inicio</a><a href="reparaciones.html">Reparaciones</a><a href="tienda.html">Tienda</a><a href="software.html">Programa de caja</a><a href="contacto.html">Contacto</a></nav><span id="pie"></span><span>Aviso legal · Privacidad · Cookies (pendiente de completar)</span></div></footer>
+<script src="js/dibujos.js"></script>
+<script src="js/datos.js"></script>
+<script src="js/comun.js"></script>
+<script src="js/tienda.js"></script>
+</body>
+</html>
